@@ -1,0 +1,5 @@
+bin/random_haiku
+bin/random_haiku_go
+bin/random_haiku_zig
+bin/random_haiku_asm
+bin/random_haiku.o
